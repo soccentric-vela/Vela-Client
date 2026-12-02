@@ -1,4 +1,4 @@
-IMAGE_NAME ?= vela
+IMAGE_NAME ?= vela-client
 
 .PHONY: build run clean delete-images
 
