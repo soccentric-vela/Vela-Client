@@ -1,6 +1,6 @@
 [Unit]
 Description=Vela Client — gRPC daemon for IV&V hardware validation
-Documentation=https://github.com/SiliconCentric/Vela-Client
+Documentation=https://github.com/soccentric-vela/Vela-Client
 After=network-online.target
 Wants=network-online.target
 StartLimitIntervalSec=60
